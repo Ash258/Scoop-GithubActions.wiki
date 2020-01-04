@@ -33,5 +33,5 @@ This test could fail for these reasons:
 
 ## Autoupdate Hash Extraction
 
-When manifest specify `$.autoupdate.hash` (or architecture specific property), then hashes have to be updated using extract mode.
+When manifest specify `$.autoupdate.hash` (or architecture specific property), then hashes have to be updated using specified automatic mode.
 This check will fail as soon as hash extraction is broken and file is downloaded.
